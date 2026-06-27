@@ -1,0 +1,35 @@
+# Build artifacts
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.run/
+
+# Test reports
+/test_reports/
+/auth_testing.md
+
+# Bundled zip
+*.zip
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+.credentials
+frontend/node_modules/.cache/default-development/2.pack
+frontend/node_modules/.cache/default-development/5.pack
+Full
+of
+Zip/frontend/node_modules/.cache/default-development/0.pack
+Zip/frontend/node_modules/.cache/default-development/5.pack
